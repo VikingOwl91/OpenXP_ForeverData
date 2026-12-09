@@ -3,7 +3,7 @@
 ## IconTexture: Interface\AddOns\OpenXP_ForeverData\icon
 ## Notes: Quest chains and quest levels for OpenXP in WoW Forever. Data from ForeverDB.net (https://foreverdb.net).
 ## Author: OpenXP contributors, data by ForeverDB.net
-## Version: 2026-12-08.8d5c36c3
+## Version: 2026-12-09.0f6924bb
 ## X-License: GPL-3.0 with an attribution term, see LICENSE.txt and NOTICE.txt
 ## X-Website: https://foreverdb.net
 
